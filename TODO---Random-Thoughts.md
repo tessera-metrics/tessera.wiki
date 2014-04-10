@@ -1,8 +1,9 @@
 # Design
 
-The general model for Cronenberg is one of _dashboards_, _queries_,
-and _presentations_. Queries are fairly obvious - they define what
-data we're pulling from Graphite.
+The general model for Cronenberg is one of **dashboards**, **queries**,
+and **presentations**. 
+
+_Queries_ define what data we're pulling from Graphite.
 
 A _presentation_ defines a visual representation for a query. In
 typical graphite dashboards those are one and the same -- a graph
@@ -35,7 +36,9 @@ could link to other dashboard too though.
 Tagging entities, like Descartes does, would be great, so each
 dashboard could have a sidebar list of related dashboards.
 
--------------------------------------------------------------------------
+-----
+
+Random thoughts follow....beware. 
 
 # Server
 
