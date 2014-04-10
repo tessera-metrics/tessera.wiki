@@ -97,9 +97,6 @@ Random thoughts follow....beware.
 - grafana query editor is decent
 - descartes editor is nice, but only edits a few parameters. descartes graph builder sucks.
 
-- [bean](https://github.com/fat/bean) for custom events (register
-  presentations w/data available events)
-
 ### Presentations
 
 #### Singlestat
@@ -108,7 +105,7 @@ Random thoughts follow....beware.
   every N seconds (using [slick](http://kenwheeler.github.io/slick/))
 
 
-# Specific Dashboards
+## Specific Dashboards
 
 - Cluster overview.
   - 1 row per machine
