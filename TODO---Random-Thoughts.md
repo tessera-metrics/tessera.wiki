@@ -42,6 +42,10 @@ Random thoughts follow....beware.
 
 # Server
 
+## Model
+
+- reusable parameterized presentations, for showing same data across a cluster, for example
+
 ## Persistence
 
 - settle on basic model
