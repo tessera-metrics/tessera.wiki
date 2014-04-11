@@ -88,6 +88,7 @@ Random thoughts follow....beware.
   - stacked area
   - pie/donut chart
   - [tasseo](https://github.com/obfuscurity/tasseo)-like presentation of single timeseries + singlestat
+- automatically switch to graphite PNG rendering if the timescale is long (more than 1 or 2 days). SVG rendering of tons of datapoints in the browser is very slow/memory intensive. 
 
 - use bootstrap grid to start
 - maybe replace with [GridList](https://github.com/uberVU/grid) or
