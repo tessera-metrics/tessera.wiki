@@ -78,22 +78,26 @@ Random thoughts follow....beware.
 
 ## Dashboard rendering
 
-- templates for basic presentations
 - "LEGO" for dashboards concept
+
+- templates for basic presentations
+  - singlestat
+  - multistat - text presentation of mean/max/last (or mean/min/max, combo of %iles, etc...)
+  - simple timeseries
+  - complex timeseries
+  - stacked area
+  - pie/donut chart
+  - [tasseo](https://github.com/obfuscurity/tasseo)-like presentation of single timeseries + singlestat
+
 - use bootstrap grid to start
 - maybe replace with [GridList](https://github.com/uberVU/grid) or
   [Gridster](https://github.com/ducksboard/gridster.js) eventually for
   slick editing. Flexible grid would go in a single span12
-
-- have a template for each presentation type (singlestat, simple line,
-  detailed line chart, etc...)
-
 - could do templating on either server or client side. Slight
-  preference for client side for the sake of interactive editing.
-
+  preference for client side for the sake of interactive editing, but 
+  easier to get going w/server side
 - Investigate frameworks like angular (which has a nice bootstrap3
   integration), backbone, spine, ember, etc...
-
 - grafana query editor is decent
 - descartes editor is nice, but only edits a few parameters. descartes graph builder sucks.
 
