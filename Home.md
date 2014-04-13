@@ -2,8 +2,8 @@
 
 ## Naming
 
-``cronenberg`` was a very automation-specific choice. As this becomes more general purpose, a more general purpose name might be appropriate. At the moment, I really like [Chronon](http://en.wikipedia.org/wiki/Chronon). 
-
+``cronenberg`` was a very automation-specific choice. As this becomes more general purpose, a more general purpose name might be appropriate. ~~At the moment, I really like [Chronon](http://en.wikipedia.org/wiki/Chronon).~~ Update: damn - it's already a [commercial system](http://chrononsystems.com/). 
+ 
 ## Design
 
 The general model for Cronenberg is one of **dashboards**, **queries**,
