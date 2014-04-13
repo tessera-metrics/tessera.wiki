@@ -11,3 +11,11 @@ bitprophet's done a ton of valuable work investigating other dashboards and thei
 
 * [Dashboard Dude]() has a [survey of graphite dashboards](http://dashboarddude.com/blog/2013/01/23/dashboards-for-graphite/) (over a year old), as well as slightly more detailed thoughts on [Tasseo](http://dashboarddude.com/blog/2013/11/09/dashboard-tasseo/) and [Giraffe](http://dashboarddude.com/blog/2013/12/16/dashboard-giraffe/). 
 * Graphite's Read the Docs site maintains [its own list of tools](http://graphite.readthedocs.org/en/latest/tools.html) which include a lot of front-ends. 
+
+## Other Graphite Front Ends
+
+The built-in Graphite front-end tools are pretty crappy, and haven't been updated in years, so there are tons of third-party dashboards. 
+
+* [Jason Dixon (obfuscurity)](http://obfuscurity.com/) is practically a one-man Graphite front-end industry all unto himself. He's created [Tasseo](https://github.com/obfuscurity/tasseo), [Descartes](https://github.com/obfuscurity/descartes), and [Dusk](https://github.com/obfuscurity/dusk), which are all complementary to each other. 
+* [Grafana](http://grafana.org/) is a recent JavaScript-based front end, derived from the [Kibana](http://www.elasticsearch.org/overview/kibana/) front end for logstash. 
+* [Giraffe](http://giraffe.kenhub.com/) is a recent dashboard, but fairly limited in functionality. Also JavaScript. 
