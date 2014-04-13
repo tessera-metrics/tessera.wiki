@@ -1,5 +1,9 @@
 * [References](References) contains links to internal dashboard investigations, and lots of external content that can be used for technical or design reference or inspiration. 
 
+## Naming
+
+``cronenberg`` was a very automation-specific choice. As this becomes more general purpose, a more general purpose name might be appropriate. At the moment, I really like [Chronon](http://en.wikipedia.org/wiki/Chronon). 
+
 ## Design
 
 The general model for Cronenberg is one of **dashboards**, **queries**,
