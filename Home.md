@@ -66,12 +66,12 @@ Random thoughts follow....beware.
 
 ## Data fetching
 
-- don't fetch data from graphite on server side (demo hack)
-- populate page with query URLs and fetch from browser
-  - will make it easier to test w/random data (randomWalkFunction())
-- keep all data results in a central object, w/names matching query
+- ~~don't fetch data from graphite on server side (demo hack)~~
+- ~~populate page with query URLs and fetch from browser
+  - will make it easier to test w/random data (randomWalkFunction())~~
+- ~~keep all data results in a central object, w/names matching query
   names set in model (for presentations to share; don't double-fetch
-  the same queries)
+  the same queries)~~
 
 
 ## Dashboard rendering
@@ -79,16 +79,16 @@ Random thoughts follow....beware.
 - "LEGO" for dashboards concept
 
 - templates for basic presentations
-  - singlestat
+  - ~~singlestat~~
   - multistat - text presentation of mean/max/last (or mean/min/max, combo of %iles, etc...)
-  - simple timeseries
-  - complex timeseries
-  - stacked area
+  - ~~simple timeseries~~
+  - ~~complex timeseries~~
+  - ~~stacked area~~
   - pie/donut chart
   - [tasseo](https://github.com/obfuscurity/tasseo)-like presentation of single timeseries + singlestat
 - automatically switch to graphite PNG rendering if the timescale is long (more than 1 or 2 days). SVG rendering of tons of datapoints in the browser is very slow/memory intensive. 
 
-- use bootstrap grid to start
+- ~~use bootstrap grid to start~~
 - maybe replace with [GridList](https://github.com/uberVU/grid) or
   [Gridster](https://github.com/ducksboard/gridster.js) eventually for
   slick editing. Flexible grid would go in a single span12
@@ -106,7 +106,6 @@ Random thoughts follow....beware.
 
 - implement a rotating multi-stat version with carousel that flips
   every N seconds (using [slick](http://kenwheeler.github.io/slick/))
-
 
 ## Specific Dashboards
 
