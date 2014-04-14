@@ -55,14 +55,9 @@ Random thoughts follow....beware.
 
 ## Persistence
 
-- settle on basic model
-  - Dashboard, query set, grid, presentations
-  - don't get too fancy!
   - using templates for clusto expansion is probably simpler/better
     than current approach of modelling every graphite function w/a
     class + special RASH class
-- persistence w/simple REST API (ala Opendash)
-  - API is optional if we do UI templating server side
 
 ## Data fetching
 
@@ -79,16 +74,11 @@ Random thoughts follow....beware.
 - "LEGO" for dashboards concept
 
 - templates for basic presentations
-  - ~~singlestat~~
   - multistat - text presentation of mean/max/last (or mean/min/max, combo of %iles, etc...)
-  - ~~simple timeseries~~
-  - ~~complex timeseries~~
-  - ~~stacked area~~
   - pie/donut chart
   - [tasseo](https://github.com/obfuscurity/tasseo)-like presentation of single timeseries + singlestat
 - automatically switch to graphite PNG rendering if the timescale is long (more than 1 or 2 days). SVG rendering of tons of datapoints in the browser is very slow/memory intensive. 
 
-- ~~use bootstrap grid to start~~
 - maybe replace with [GridList](https://github.com/uberVU/grid) or
   [Gridster](https://github.com/ducksboard/gridster.js) eventually for
   slick editing. Flexible grid would go in a single span12
@@ -99,13 +89,6 @@ Random thoughts follow....beware.
   integration), backbone, spine, ember, etc...
 - grafana query editor is decent
 - descartes editor is nice, but only edits a few parameters. descartes graph builder sucks.
-
-### Presentations
-
-#### Singlestat
-
-- implement a rotating multi-stat version with carousel that flips
-  every N seconds (using [slick](http://kenwheeler.github.io/slick/))
 
 ## Specific Dashboards
 
@@ -119,7 +102,5 @@ Random thoughts follow....beware.
 
 ## Miscellany
 
-- Add support for dark/light theme switching
 - could use graphite raw format instead of JSON. more efficient to transfer.
-- cubism.js!
 - loading activity indicator
