@@ -1,4 +1,4 @@
-## Urban Airship Docs
+# Urban Airship Docs
 
 bitprophet's done a ton of valuable work investigating other dashboards and their limitations/issues:
 
@@ -6,6 +6,11 @@ bitprophet's done a ton of valuable work investigating other dashboards and thei
 * [OPS-4482 - Graphite dashboarding](https://tofurkey.urbanairship.com/browse/OPS-4482)
 * [OPS-4768 - Consider Tasseo for ultra high level overviews](https://tofurkey.urbanairship.com/browse/OPS-4768)
 * [OPS-5974 - Bigboard-oriented dashboarding](https://tofurkey.urbanairship.com/browse/OPS-5974)
+
+# Inspiration
+
+* [stathat](http://www.stathat.com) has some interesting data displays [showcased on their blog](http://blog.stathat.com/2014/04/09/web-app-interface-changes-stats.html), along with a rundown of [what powers the UI](http://blog.stathat.com/2014/04/10/whats-powering-the-new-web-interface.html). 
+* Ditto for github's [internal performance dashboard app](https://github.com/blog/1252-how-we-keep-github-fast). 
 
 ## External Graphite Dashboard Surveys
 
@@ -20,7 +25,3 @@ The built-in Graphite front-end tools are pretty crappy, and haven't been update
 * [Grafana](http://grafana.org/) is a recent JavaScript-based front end, derived from the [Kibana](http://www.elasticsearch.org/overview/kibana/) front end for logstash. 
 * [Giraffe](http://giraffe.kenhub.com/) is a recent dashboard, but fairly limited in functionality. Also JavaScript. 
 
-## Inspiration
-
-* [stathat](http://www.stathat.com) has some interesting data displays [showcased on their blog](http://blog.stathat.com/2014/04/09/web-app-interface-changes-stats.html), along with a rundown of [what powers the UI](http://blog.stathat.com/2014/04/10/whats-powering-the-new-web-interface.html). 
-* Ditto for github's [internal performance dashboard app](https://github.com/blog/1252-how-we-keep-github-fast). 
