@@ -93,17 +93,3 @@ Random thoughts follow....beware.
 - grafana query editor is decent
 - descartes editor is nice, but only edits a few parameters. descartes graph builder sucks.
 
-## Specific Dashboards
-
-- Cluster overview.
-  - 1 row per machine
-  - CPU, memory, network, disk
-
-- Cluster Java overview (per service)
-  - 1 row per machine for a single service
-  - java memory spaces, thread pools
-
-## Miscellany
-
-- could use graphite raw format instead of JSON. more efficient to transfer.
-- loading activity indicator
