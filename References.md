@@ -24,4 +24,5 @@ The built-in Graphite front-end tools are pretty crappy, and haven't been update
 * [Jason Dixon (obfuscurity)](http://obfuscurity.com/) is practically a one-man Graphite front-end industry all unto himself. He's created [Tasseo](https://github.com/obfuscurity/tasseo), [Descartes](https://github.com/obfuscurity/descartes), and [Dusk](https://github.com/obfuscurity/dusk), which are all complementary to each other. 
 * [Grafana](http://grafana.org/) is a recent JavaScript-based front end, derived from the [Kibana](http://www.elasticsearch.org/overview/kibana/) front end for logstash. 
 * [Giraffe](http://giraffe.kenhub.com/) is a recent dashboard, but fairly limited in functionality. Also JavaScript. 
+* [Graphitus](http://ezbz.github.io/graphitus/) is another client-side dashboard, starting with graphite static images at high level, drilling down to interactive graphs. 
 
