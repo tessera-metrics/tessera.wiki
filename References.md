@@ -21,8 +21,29 @@ bitprophet's done a ton of valuable work investigating other dashboards and thei
 
 The built-in Graphite front-end tools are pretty crappy, and haven't been updated in years, so there are tons of third-party dashboards. 
 
-* [Jason Dixon (obfuscurity)](http://obfuscurity.com/) is practically a one-man Graphite front-end industry all unto himself. He's created [Tasseo](https://github.com/obfuscurity/tasseo), [Descartes](https://github.com/obfuscurity/descartes), and [Dusk](https://github.com/obfuscurity/dusk), which are all complementary to each other. 
+
+### Javascript
+
 * [Grafana](http://grafana.org/) is a recent JavaScript-based front end, derived from the [Kibana](http://www.elasticsearch.org/overview/kibana/) front end for logstash. 
 * [Giraffe](http://giraffe.kenhub.com/) is a recent dashboard, but fairly limited in functionality. Also JavaScript. 
 * [Graphitus](http://ezbz.github.io/graphitus/) is another client-side dashboard, starting with graphite static images at high level, drilling down to interactive graphs. 
 
+### Ruby
+
+* [Jason Dixon (obfuscurity)](http://obfuscurity.com/) is practically a one-man Graphite front-end industry all unto himself. He's created [Tasseo](https://github.com/obfuscurity/tasseo), [Descartes](https://github.com/obfuscurity/descartes), and [Dusk](https://github.com/obfuscurity/dusk), which are all complementary to each other. 
+* [gdash](https://github.com/ripienaar/gdash)
+* [pencil](https://github.com/fetep/pencil). More configuration via Ruby DSL; not updated in over a year. 
+* [rearview](https://github.com/livingsocial/rearview/), from Living Social. Originally written in Scala, now in Ruby. More of a monitoring framework on top of graphite's data. 
+
+### Python
+
+* [Leonardo](https://github.com/PrFalken/leonardo) is a re-write of [gdash](https://github.com/ripienaar/gdash) in Python, with some extensions. 
+* [Graph-Index](https://github.com/douban/graph-index) has some interesting ideas about making metrics easier to find. 
+* [Graphite-Observer](https://github.com/huoxy/graphite-observer) has a bubble view for actionable metrics. Interface copied from Graph-Index.
+* Vimeo's [Graph-Explorer](http://vimeo.github.io/graph-explorer/) emphasizes discovery over presentation
+
+### PHP
+
+* [Tattle](https://github.com/wayfair/Graphite-Tattle) focuses on thresholds and predictive checks. Written in PHP. 
+* [Graphsky](https://github.com/hyves-org/graphsky)
+* [Orion](https://github.com/gree/Orion)
