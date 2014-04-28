@@ -1,12 +1,5 @@
 * [References](References) contains links to internal dashboard investigations, and lots of external content that can be used for technical or design reference or inspiration. 
-
-## Naming
-
-``cronenberg`` was a very automation-specific choice. As this becomes more general purpose, a more general purpose name might be appropriate. ~~At the moment, I really like [Chronon](http://en.wikipedia.org/wiki/Chronon).~~ Update: damn - it's already a [commercial system](http://chrononsystems.com/). 
  
-## Requirements 
-
-Jeff did a great job of laying out some well-organized requirements in this [jira comment](https://tofurkey.urbanairship.com/browse/OPS-4482?focusedCommentId=43802&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-43802)
 ## Design
 
 The general model for Cronenberg is one of **dashboards**, **queries**,
@@ -41,8 +34,3 @@ linking to a graph that shows average and all the percentiles). If
 it's a drill down to a single chart that would be displayed
 effectively as a dashboard with a single, large presentation. They
 could link to other dashboard too though.
-
-Tagging entities, like Descartes does, would be great, so each
-dashboard could have a sidebar list of related dashboards.
-
-
