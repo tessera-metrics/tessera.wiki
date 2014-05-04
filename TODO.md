@@ -1,5 +1,3 @@
-# Tasks
-
 ### Build/Organization
 
 - integrate some proper JS build-fu to minify and compress all the
@@ -161,8 +159,7 @@
   - user preferences
 
 
-# Done
------------------------------------------------------------------------------
+## Done
 
 #### Optimization
 
