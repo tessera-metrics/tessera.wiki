@@ -77,6 +77,7 @@
     Stephen Few's [bullet graph](http://www.perceptualedge.com/articles/misc/Bullet_Graph_Design_Spec.pdf).
   - horizon graphs with [Cubism](http://square.github.io/cubism/)
 - Updates to existing presentations
+  - [ ] Thought of a use for the icon picker - adding icons to singlestats (& jumbotron version) could be nice. Potentially change icon along w/threshold rendering. 
   - [ ] 2nd Y axis support
     - existing options should change from yAxisLabel, yAxisThis, yAxisThat to an array of axis options
   - [ ] allow selection of which columns are display in ``SummationTable``
