@@ -78,6 +78,7 @@
     Stephen Few's [bullet graph](http://www.perceptualedge.com/articles/misc/Bullet_Graph_Design_Spec.pdf).
   - horizon graphs with [Cubism](http://square.github.io/cubism/)
 - Updates to existing presentations
+  - [ ] Switch to [Marked](https://github.com/chjj/marked) for markdown rendering - it supports git-flavored markdown (and other niceties)
   - [ ] Thought of a use for the icon picker - adding icons to singlestats (& jumbotron version) could be nice. Potentially change icon along w/threshold rendering. 
   - [ ] 2nd Y axis support
     - existing options should change from yAxisLabel, yAxisThis, yAxisThat to an array of axis options
