@@ -147,6 +147,7 @@
 
 ### Navigation
 
+- Table of Contents -- [tocify](http://gregfranko.com/jquery.tocify.js/) generates an interactive TOC from the DOM with bootstrap styling and scroll-spy support; could be good for large dashboards with lots of sections.
 - Drilldowns - define links from individual presentations to other
   dashboards, or to larger presentations (i.e. a generic dashboard
   page that shows a single presentation from the parent scaled up)
