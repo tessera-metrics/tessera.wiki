@@ -112,7 +112,7 @@
 - [ ] display count of queries
 - [ ] display count of presentations
 - [ ] basic info updates (title, category, tags)
-- [ ] add notifications confirming delete (or update, etc...)
+- [x] add notifications confirming delete (or update, etc...)
 - [ ] Grafana's [javascript parser for graphite queries](https://github.com/torkelo/grafana/tree/master/src/app/services/graphite) could be useful
 
 ### UI
@@ -123,7 +123,7 @@
   carbon metrics, on the state of the graphite system itself
 - [x] add option for readable slugs in UI URLs
 - custom error views (for 404, etc...)
-- integrate a **notification/alert** lib for error messages & general notifications.
+- [x] integrate a **notification/alert** lib for error messages & general notifications.
     - [messenger](http://github.hubspot.com/messenger/docs/welcome/)
     - [bootstrap-growl](http://bootstrap-growl.remabledesigns.com/)
     - [pnotify](http://sciactive.com/pnotify/)
