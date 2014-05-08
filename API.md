@@ -11,7 +11,7 @@ Any endpoint which can list more than one dashboard entities supports the follow
 
 List all dashboards, returning their metadata, or create a new dashboard. 
 
-#### ``/api/dashboard/<id>`` (GET, PUT)
+#### ``/api/dashboard/<id>`` (GET, PUT, DELETE)
 
 Retrieve or update a single dashboard. By default this returns only the dashboard metadata, not the complete definition. The complete definition will be included by passing the ``definition=true`` query parameter. The UI fetches the dashboard with ``rendering=true``, which also includes the current config and preferences objects, which are necessary for dashboard rendering. 
 
