@@ -117,6 +117,7 @@
 
 ### UI
 
+- [ ] Tag links on the dashboard list page don't preserve sorting options
 - Investigate [react](http://facebook.github.io/react/)
   - [Why you might not need MVC with React](http://www.code-experience.com/why-you-might-not-need-mvc-with-reactjs/)
 - Add option to include a graph on the front page - something like our
