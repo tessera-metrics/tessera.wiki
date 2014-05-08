@@ -1,3 +1,4 @@
+## Dashboard Endpoints
 
 #### ``/api/dashboard`` (GET, POST)
 
