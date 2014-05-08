@@ -7,6 +7,9 @@
 * [Client Model]()
 * [Persistence Model]()
 * [API](API)
+  * [Dashboards](API#dashboards)
+  * [Tags](API#tags)
+  * [Assorted](API#assorted)
 
 #### Rendering
 
