@@ -1,13 +1,15 @@
-## Dashboard Endpoints
+### Dashboard Endpoints
+
+##### Sorting Parameters
+
+Any endpoint which can list more than one dashboard entities supports the following query parameters to control sorting:
+
+* ``sort`` - A criterion to sort the resulting list by. One of ``created``, ``modified``, ``title``, ``category``, or ``id``
+* ``order`` - The sorting order. One of ``asc`` or ``desc`` (defaults to ``asc``). 
 
 #### ``/api/dashboard`` (GET, POST)
 
 List all dashboards, returning their metadata, or create a new dashboard. 
-
-##### Optional Parameters
-
-* ``sort`` - A criterion to sort the resulting list by. One of ``created``, ``modified``, ``title``, ``category``, or ``id``
-* ``order`` - The sorting order. One of ``asc`` or ``desc`` (defaults to ``asc``). 
 
 #### ``/api/dashboard/<id>`` (GET, PUT)
 
@@ -17,12 +19,44 @@ Retrieve or update a single dashboard. By default this returns only the dashboar
 
 Retrieve all dashboards tagged with ``<tag>``. 
 
-##### Optional Parameters
+#### ``/api/dashboard/category/<cat>`` (GET)
 
-* ``sort`` - A criterion to sort the resulting list by. One of ``created``, ``modified``, ``title``, ``category``, or ``id``
-* ``order`` - The sorting order. One of ``asc`` or ``desc`` (defaults to ``asc``). 
+Retrieve all dashboards that belong to the category ``<cat>``. 
 
 #### ``/api/dashboard/<id>/definition`` (GET, PUT)
 
 Manage the definition for a single dashboard; can be used to update the dashboard contents independently of the metadata. 
 
+### Assorted 
+
+#### ``/api/config`` (GET)
+
+Retrieve the current configuration in the ``config`` property of the response. 
+
+**Example Response**
+
+```json
+{ 
+  "ok": true,
+  "config" : {
+    "DEFAULT_FROM_TIME" : "-3h", 
+    "GRAPHITE_URL" : "http://graphite.prod.urbanairship.com"
+  }
+}
+```
+
+#### ``/api/preferences`` (GET, PUT)
+
+Retrieve or set the current user preferences. 
+
+**Example Response**
+
+```json
+{
+  "ok": true, 
+  "preferences": {
+    "interactive": false, 
+    "theme": "light"
+  }
+}
+```
