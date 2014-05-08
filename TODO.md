@@ -3,12 +3,8 @@
 - integrate some proper JS build-fu to minify and compress all the
   javascript, etc...
 - _Grunt_
-  - [x] Precompile client side templates with
-    [grunt-contrib-handlebars](https://github.com/gruntjs/grunt-contrib-handlebars)
   - [ ] Compile CSS from LESS with
     [grunt-contrib-less](https://github.com/gruntjs/grunt-contrib-less)
-  - [x] Files can be extracted from bower with
-    [grunt-bower](https://www.npmjs.org/package/grunt-bower)
   - [ ] More sophisticated javascript concatenation + minification can be
     done with
     [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify)
@@ -54,8 +50,6 @@
 - [ ] custom error views for API that return proper API responses
 - [ ] Refactor how from_json() works, maybe a metaclass or somesuch, to
   cut down on the janky dispatching. UPDATE: With the model existing on the client side now, the server side implementation is likely to disappear soon. 
-- [x] element_id doesn't need to be stored; just generate unique element
-  IDs in expanded API view. Current method has chance for collisions.
 
 ### Presentations
 
@@ -85,21 +79,12 @@
   - [ ] allow selection of which columns are display in ``SummationTable``
   - [ ] ``JumboTronSinglestat`` is a hack. A properly responsive presentation
     that scales w/size of parent would rock.
-  - [x] threshold to automatically switch to graphite rendering for long
-  time windows (SVG rendering in browser gets slow). UPDATE: This is largely rendered irrelevant by the existing static/dynamic switch, and defaulting to static rendering
   - [ ] more options for time formatting
   - [ ] tabbed dashboard sections (not as useful as auto-flipping carousel for bigboard displays)
 
 ### Actions/Drilldowns
 
-- [x] Action menu
-  - [x] chart.io has the same thing
-    [see live demo](https://chartio.com/project/9258/dash/10832/?gf162633_start=2014-03-27&gf162633_end=2014-04-26&gf2241_start=2012-W41&gf2241_end=2013-W19)
-    but the menu appears on mouseover. shouldn't be hard to do for
-    cronenberg too, since the menu is actually in a div that's outside
-    the charts (shouldn't conflict w/chart events)
-    - [x] Simple option is just show them in regular view, and hide them in fullscreen
-- [x] create some demo dashboards with drilldown explorations
+- [ ] create some demo dashboards with drilldown explorations
   - time shifting
     - ``SummationComparisonTable`` will be a good one to add for that
   - percentile expansion
@@ -112,7 +97,6 @@
 - [ ] display count of queries
 - [ ] display count of presentations
 - [ ] basic info updates (title, category, tags)
-- [x] add notifications confirming delete (or update, etc...)
 - [ ] Grafana's [javascript parser for graphite queries](https://github.com/torkelo/grafana/tree/master/src/app/services/graphite) could be useful
 
 ### UI
@@ -122,20 +106,13 @@
   - [Why you might not need MVC with React](http://www.code-experience.com/why-you-might-not-need-mvc-with-reactjs/)
 - Add option to include a graph on the front page - something like our
   carbon metrics, on the state of the graphite system itself
-- [x] add option for readable slugs in UI URLs
 - custom error views (for 404, etc...)
-- [x] integrate a **notification/alert** lib for error messages & general notifications.
-    - [messenger](http://github.hubspot.com/messenger/docs/welcome/)
-    - [bootstrap-growl](http://bootstrap-growl.remabledesigns.com/)
-    - [pnotify](http://sciactive.com/pnotify/)
-    - [bootstrap-notify](https://github.com/goodybag/bootstrap-notify)
 - custom **date-time range picker**
   - [bootstrap-datetimepicker](https://github.com/Eonasdan/bootstrap-datetimepicker)
     looks very nice, fits well with bootstrap 3.
 - configuration for the recent time ranges shown in the easy picker
 - user preferences page
   - default auto-refresh period
-  - [x] color theme
   - recent time ranges
   - whether action menus are shown by default or not
 - Grid alternatives. Other ways of laying out the dashboard grid, as an alternative to the
@@ -155,7 +132,7 @@
 
 ### Demos
 
-- Add chef runs to single node overview
+- [ ] Add chef runs to single node overview
 
 ### Integration
 
@@ -164,132 +141,12 @@
   - user preferences
 
 
-## Done
 
-#### Optimization
-
-- [x] In non-interactive graph mode, don't evaluate the raw data queries
-  if there are no textual presentations
-
-#### Model & Persistence
-
-- [x] more sophisticated persistence (i.e. SQLAlchemy or somesuch) that
-  would allow tagging and searching by tag
-- [x] add support for multi-valued queries (graphite URL api supports
-  multiple values for target). Will help with graphite dashboard
-  importing
-- [x] Persistence for model objects via cask
-
-#### API
-
-- [x] accept inline definition in POST /api/dashboard
-- [x] refactor API to a flask blueprint to reuse for different model
-  classes Update: nah, maybe not. API surface area is small, and hand-tuning is good.
-- [x] queries should be dumped to JSON without graphite hostname or
-  format=json in URL. Need a render_url_path w/o format or host
-- [x] basic API for dashboards
-
-#### Presentations
-
-  - [x] [tasseo](https://github.com/obfuscurity/tasseo)-style simple graphs (combination of a
-    singlestat and simple_time_series with fill)
-  - [x] pie/donut chart needs some CSS tweaking for dark mode
-  - [x] thresholds for alert colors (i.e. turn value in singlestat yellow/orange/red)
-  - [x] dashboard sections. Section = separator + heading + rows, collapsible (click on heading)
-- [x] titles
-- [x] donut/pie charts
-- [x] replace use of jquery.number with d3.format. No need to carry around
-  two number formatters.
-- [x] height needs to be a first-class attribute, not just smashed into css_class
-- [x] min/max/mean/total datatable - see
-  [stathat](http://blog.stathat.com/2014/04/09/web-app-interface-changes-stats.html)
-  for a nice example (and a
-  [rundown of the components used](http://blog.stathat.com/2014/04/10/whats-powering-the-new-web-interface.html)).
-- [x] axis labels
-- [x] Lists of presentations per cell
-- [x] text presentations. Just put some formatted text in a grid Cell for
-  explanation. Render markdown with
-  [markdown.js](https://github.com/evilstreak/markdown-js) or
-  [showdown.js](https://github.com/coreyti/showdown). Alternatively,
-  here's a [flask snippet](http://flask.pocoo.org/snippets/19/) for
-  rendering markdown server-side.
-      - [x] [Flask-Misaka](https://flask-misaka.readthedocs.org/en/latest/)
-        looks even better. Presentation template would just be
-        {{item.text|markdown}}
-
-#### Actions/Drilldowns
-
-- [x] Add action menu to some presentations
-  - [x] replace graphite SVG export w/D3 SVG
-  - [x] have a single function for graphite render URL that dispatches on item type
-  - [x] Hide in fullscreen
-  - [x] Open in Graphite Composer
-    - [x] take the render URL and replace ``/render`` with ``/composer`` and remove ``format=json``
-
-
-#### Editing
-
-- [x] Update dashboard list
-  - [x] display dashboard counts in tag selector
-  - [x] render client side
-  - [x] better presentation (2 lines per entry, title, last modified time)
-  - [x] action menu on each row, to delete or duplicate (or others)
-- [x] Client-side rendering. Not strictly needed for creating an editor, but preferable.
-  - [x] passing complex options to javascript code is clumsy using server side templates
-  - [x] needed for dynamic editing
-  - [x] depends on API
-  - [x] API depends on persistence
-  - [x] tentative candidate is [Handlebars](http://handlebarsjs.com/)
-    - [x] probably need to define a block helper for render dispatching
-      based on presentation type. Don't think Handlebars has callable
-      macros like jinja2.
-
-#### UI
-
-- [x] static vs. interactive images as default
-  - [x] currently a little simplistic; the toggle on the dashboard page
-    should not change the session's persistent setting
-- [x] [bootbox](http://bootboxjs.com/) could potentially remove a lot of markup for modals
-- [x] auto-refresh
-- [x] refresh button
-- [x] Add a 'full screen' button that removes everything except the
-  dashboard grid from the view (and a 'back' button to restore it)
-  - [x] already have ``cronenberg.enterFullScreen()`` and
-    ``cronenberg.exitFullScreen()`` APIs with events. UI bits just
-    need to register for those events to hide/show.
-  - [x] alternatively, just use data-attributes for fullscreen hide/show
-  - [x] drop-down version of the range picker menu, to save space
-  - [x] In full-screen, put the title, range picker, current time, and
-    exit fullscreen button all on one line
-- [x] dark/light theme switching
-  - [x] session persistence
-
-#### Navigation
-
-- [x] Featured dashboards on front page are currently hard-coded. They should be driven from metadata
-  (need to add metadata to back-end first; probably by adding in a SQL datastore)
-- [x] Tags. Produce a related dashboards list based on common tags (also requires metadata store)
-
-#### Integration
-
-- [x] import of graphite built-in dashboards
-- [x] start with anonymous, non-persistent sessions. 
-- [x] excise dependence on toolbox's graphite classes entirely (partway there already) 
-
-#### Third Party Components
-
-- [x] upgrade to bootstrap3 (darkstrap support is only unofficial and
-  incomplete so far - see
-  [here](https://github.com/danneu/darkstrap/issues/17))
-- [x] upgrade to jQuery 1.11
-
-#### Bugs
-
-- [x] yAxis labels. probably a JS scoping issue. Nope, it was Python.
-- [x] hover! Why do the tables all have hover backgrounds when I haven't
-  specified class="table-hover", and why is the background in dark
-  mode excessively light?
-- [x] bottom margin on graphs has disappeared. wtf?
-  - [x] it's the dashboard-height classes. NVD3 renders the svg taller
-    than them, so they get clipped. Remove the height classes after
-    rendering? patch nvd3?
+- [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
+- [ ] support Query objects in the API (currently client-side only; just strings in API)
+- [ ] switch markdown rendering to marked, which supports GFM
+- [ ] enable auto-refresh by default
+- [ ] preference for default auto-refresh interval
+- [ ] Add some small UI indicator of what the current refresh period is
+- [ ] fix the interactive-mode toggle button's active state
+- [ ] set up list of color themes dynamically; move .css files to a themes dir
