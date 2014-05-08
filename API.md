@@ -1,4 +1,4 @@
-### Dashboard Endpoints
+### Dashboards
 
 ##### Sorting Parameters
 
@@ -26,6 +26,16 @@ Retrieve all dashboards that belong to the category ``<cat>``.
 #### ``/api/dashboard/<id>/definition`` (GET, PUT)
 
 Manage the definition for a single dashboard; can be used to update the dashboard contents independently of the metadata. 
+
+### Tags
+
+#### ``/api/tag`` (GET)
+
+List all tags. 
+
+#### ``/api/tag/<id>`` (GET, PUT)
+
+Retrieve or update a specific tag. 
 
 ### Assorted 
 
