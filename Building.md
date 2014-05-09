@@ -1,5 +1,5 @@
-In order to get this project running from source, you will need to have python, 
-node.js, and a C compiler installed. node.js is used for building the web assets, 
+In order to get this project running from source, you will need to have [python](https://www.python.org/), 
+[node.js](http://nodejs.org/), and a C compiler installed. node.js is used for building the web assets, 
 but is not used for running the server. 
 
 ### Setting up the Python Environment
