@@ -6,8 +6,8 @@
 
 #### The Model
 
-* [Client Model]()
-* [Database Model](Database)
+* [Client Model](#)
+* [Database Model](#)
 * [API](API)
   * [Dashboards](API#dashboards)
   * [Tags](API#tags)
@@ -15,4 +15,4 @@
 
 #### Rendering
 
-* [Rendering with Dashboard Item Templates]()
+* [Rendering with Dashboard Item Templates](#)
