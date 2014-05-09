@@ -1,6 +1,7 @@
 #### Introduction
 
 * [Overview](Home#overview)
+* [Building from Source](Building from Source)
 * [To-Do List](TODO)
 
 #### The Model
