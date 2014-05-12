@@ -62,8 +62,8 @@
     carousel (i.e. [Slick](http://kenwheeler.github.io/slick) which is
     the......slickest carousel I've found yet).
   - nvd3 can do combination area/line graphs
-    (such as [jquery.sparkline](http://omnipotent.net/jquery.sparkline/#s-about)).
-  - [ ] nvd3's [sparkline plus](https://github.com/novus/nvd3/blob/master/examples/sparklinePlus.html) probably obviates the need for a separate sparkline lib
+  - Integrate actual sparklines (such as [jquery.sparkline](http://omnipotent.net/jquery.sparkline/#s-about) or [peity(http://benpickles.github.io/peity/)) for very high density displays. 
+  - [ ] nvd3's [sparkline plus](https://github.com/novus/nvd3/blob/master/examples/sparklinePlus.html) might obviate the need for a separate sparkline lib
   - [ ] [reD3](http://bugzu.github.io/reD3/) has an interesting [day/hour heatmap](http://bugzu.github.io/reD3/#/heatmap)
   - [punchcard](https://github.com/fogleman/Punchcard) is similar, implementing a github-style punchcard view. In python, so server-side.
   - [dc.js](http://nickqizhu.github.io/dc.js/) with [crossfilter](http://square.github.io/crossfilter/).
