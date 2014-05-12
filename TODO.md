@@ -32,6 +32,8 @@
     - or breaking out a multi-host chart into one chart per host
     - or simple link to another dashboard
     - Presentations can have more than one transform
+- The [simple-statistics](https://github.com/tmcw/simple-statistics) library looks like an easy way to add more sophisticated stats analyses to the client side. 
+  - graphite can also do a lot more of that in queries, but integrating that into drilldowns is trickier without parsing graphite expressions
 - add standard deviation to summation model
 - only dashboards are named entities right now. Presentations should
   *optionally* be named entities, so they can be reused between
