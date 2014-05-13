@@ -123,7 +123,7 @@
   - [uberVU grid](https://github.com/uberVU/grid)
   - [gridster.js](https://github.com/ducksboard/gridster.js)
   - [jquery.shapeshift](https://github.com/McPants/jquery.shapeshift)
-- other themes, like [Solarized](http://ethanschoonover.com/solarized).
+- [x] other themes, like [Solarized](http://ethanschoonover.com/solarized).
 
 ### Navigation
 
