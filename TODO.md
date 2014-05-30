@@ -96,6 +96,7 @@
 
 ### Editing
 
+- [sidr](http://www.berriart.com/sidr/) looks like an easy way to add an editing sidebar
 - [ ] display count of queries
 - [ ] display count of presentations
 - [ ] basic info updates (title, category, tags)
