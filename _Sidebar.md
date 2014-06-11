@@ -1,18 +1,4 @@
 #### Introduction
 
-* [Overview](Home#overview)
 * [Building from Source](Building)
 * [To-Do List](TODO)
-
-#### The Model
-
-* [Client Model](#)
-* [Database Model](#)
-* [API](API)
-  * [Dashboards](API#dashboards)
-  * [Tags](API#tags)
-  * [Assorted](API#assorted)
-
-#### Rendering
-
-* [Rendering with Dashboard Item Templates](#)
