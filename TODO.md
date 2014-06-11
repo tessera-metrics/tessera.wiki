@@ -28,17 +28,6 @@
 - The [simple-statistics](https://github.com/tmcw/simple-statistics) library looks like an easy way to add more sophisticated stats analyses to the client side. 
   - graphite can also do a lot more of that in queries, but integrating that into drilldowns is trickier without parsing graphite expressions
 - add standard deviation to summation model
-- only dashboards are named entities right now. Presentations should
-  *optionally* be named entities, so they can be reused between
-  dashboards w/o duplication (ditto queries).
-  - templatized presentations should also be named entities
-  - that requires queries to be (optionally) named entities too, since
-    they're independent of presentations
-  - groups (such as sections, see below) are probably the most useful
-    form of shared building-block.
-  - UPDATE: Now that dashboards are also dashboard-items, dashboard is
-    already effectively a unit of named reuse. No real need to have a
-    separate unit. Hooray for consistent models.
 
 ### API
 
