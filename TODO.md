@@ -38,8 +38,6 @@
 ### Presentations
 
 - New presentations
-  - [ ] ``SummationComparisonTable``, compare 2 series w/% change indicator (see stathat)
-  - [ ] ``ComparisonSingleStat`` - compare a single summation number between two metrics (i.e. this week & last) w/%change as the primary value shown. Show actual A/B numbers smaller
   - [ ] For very compact dashboards summarizing lots of metrics, could use simple [bootstrap badges](http://getbootstrap.com/components/#badges) for a
     singlestat value, plus actual mini sparklines
   - [ ] multi-stat version of ``SingleStat`` that flips through them using a
@@ -56,15 +54,14 @@
     Stephen Few's [bullet graph](http://www.perceptualedge.com/articles/misc/Bullet_Graph_Design_Spec.pdf).
   - horizon graphs with [Cubism](http://square.github.io/cubism/)
 - Updates to existing presentations
-  - [x] Switch to [Marked](https://github.com/chjj/marked) for markdown rendering - it supports git-flavored markdown (and other niceties)
   - [ ] Thought of a use for the icon picker - adding icons to singlestats (& jumbotron version) could be nice. Potentially change icon along w/threshold rendering. 
   - [ ] 2nd Y axis support
     - existing options should change from yAxisLabel, yAxisThis, yAxisThat to an array of axis options
-  - [ ] allow selection of which columns are display in ``SummationTable``
+  - [ ] allow selection of which columns are displayed in ``SummationTable``
   - [ ] ``JumboTronSinglestat`` is a hack. A properly responsive presentation
     that scales w/size of parent would rock.
   - [ ] more options for time formatting
-  - [ ] tabbed dashboard sections (not as useful as auto-flipping carousel for bigboard displays)
+  - [ ] tabbed dashboard item container; can contain any items, including dashboard references. If contains a dashboard ref, the referenced dashboard should be rendered dynamically?
 
 ### Actions/Drilldowns
 
@@ -81,7 +78,6 @@
 - [sidr](http://www.berriart.com/sidr/) looks like an easy way to add an editing sidebar
 - [ ] display count of queries
 - [ ] display count of presentations
-- [ ] basic info updates (title, category, tags)
 - [ ] Grafana's [javascript parser for graphite queries](https://github.com/torkelo/grafana/tree/master/src/app/services/graphite) could be useful
 
 ### UI
@@ -106,25 +102,10 @@
   - [uberVU grid](https://github.com/uberVU/grid)
   - [gridster.js](https://github.com/ducksboard/gridster.js)
   - [jquery.shapeshift](https://github.com/McPants/jquery.shapeshift)
-- [x] other themes, like [Solarized](http://ethanschoonover.com/solarized).
 
 ### Navigation
 
 - Table of Contents -- [tocify](http://gregfranko.com/jquery.tocify.js/) generates an interactive TOC from the DOM with bootstrap styling and scroll-spy support; could be good for large dashboards with lots of sections.
-- Drilldowns - define links from individual presentations to other
-  dashboards, or to larger presentations (i.e. a generic dashboard
-  page that shows a single presentation from the parent scaled up)
-
-### Demos
-
-- [ ] Add chef runs to single node overview
-
-### Integration
-
-- LDAP integration
-  - persistent sessions based on login
-  - user preferences
-
 
 
 - [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
