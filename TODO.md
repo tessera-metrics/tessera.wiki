@@ -93,3 +93,41 @@
 - [ ] Add some small UI indicator of what the current refresh period is
 - [ ] fix the interactive-mode toggle button's active state
 - [ ] set up list of color themes dynamically based on themes dir
+
+
+-----
+
+From notes.md:
+
+### Transforms
+
+Given current state of pushState handling, hiding transform menu items
+in transform mode is good.  When browser history handling is cleaner,
+however, being able to replace current transform in-place might be
+good.
+
+I.e. after applying the TimeSpan transform, you might then want to
+apply Isolate to one of them.
+
+Oh, wait -- that's compositing transforms. Easy to do in the model,
+much trickier to handle in the UX. Still....worth investigating.
+
+example URI: ``/dashboard/1/slug/d4/TimeShift/d2/Isolate``
+
+#### Isolate
+
+- Could add a view of the graphite targets as well, in a tab (similar
+  to the Instrument view from Opendash)
+
+#### Series representation
+
+Introduced ds.charts.process_series to handle transforming from
+graphite's JSON format to d3 or flot format. For snapshots, will need
+to store in canonical format and transform on render.
+
+
+## Flot
+
+- format values using d3.format() according to item
+- preserve that formatting in the tooltip
+- rework the tooltip to look closer to the one in nvd3
