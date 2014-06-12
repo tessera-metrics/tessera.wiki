@@ -92,4 +92,4 @@
 - [ ] preference for default auto-refresh interval
 - [ ] Add some small UI indicator of what the current refresh period is
 - [ ] fix the interactive-mode toggle button's active state
-- [ ] set up list of color themes dynamically; move .css files to a themes dir
+- [ ] set up list of color themes dynamically based on themes dir
