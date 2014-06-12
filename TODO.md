@@ -59,21 +59,9 @@
   - [ ] more options for time formatting
   - [ ] tabbed dashboard item container; can contain any items, including dashboard references. If contains a dashboard ref, the referenced dashboard should be rendered dynamically?
 
-### Actions/Drilldowns
-
-- [ ] create some demo dashboards with drilldown explorations
-  - time shifting
-    - ``SummationComparisonTable`` will be a good one to add for that
-  - percentile expansion
-  - moving averages/medians
-  - mostDeviant
-  - scan obfuscurity's blog and teh int3rwebz for interesting graphite tricks that could be automated
-
 ### Editing
 
 - [sidr](http://www.berriart.com/sidr/) looks like an easy way to add an editing sidebar
-- [ ] display count of queries
-- [ ] display count of presentations
 - [ ] Grafana's [javascript parser for graphite queries](https://github.com/torkelo/grafana/tree/master/src/app/services/graphite) could be useful
 
 ### UI
@@ -81,17 +69,13 @@
 - [ ] Tag links on the dashboard list page don't preserve sorting options
 - Investigate [react](http://facebook.github.io/react/)
   - [Why you might not need MVC with React](http://www.code-experience.com/why-you-might-not-need-mvc-with-reactjs/)
-- Add option to include a graph on the front page - something like our
-  carbon metrics, on the state of the graphite system itself
 - custom error views (for 404, etc...)
 - custom **date-time range picker**
   - [bootstrap-datetimepicker](https://github.com/Eonasdan/bootstrap-datetimepicker)
     looks very nice, fits well with bootstrap 3.
-- configuration for the recent time ranges shown in the easy picker
 - user preferences page
   - default auto-refresh period
   - recent time ranges
-  - whether action menus are shown by default or not
 - Grid alternatives. Other ways of laying out the dashboard grid, as an alternative to the
   bootstrap CSS grid. Some of these are interactive, with possibilities for editing.
   - [Nested](http://suprb.com/apps/nested/)
@@ -99,9 +83,7 @@
   - [gridster.js](https://github.com/ducksboard/gridster.js)
   - [jquery.shapeshift](https://github.com/McPants/jquery.shapeshift)
 
-### Navigation
 
-- Table of Contents -- [tocify](http://gregfranko.com/jquery.tocify.js/) generates an interactive TOC from the DOM with bootstrap styling and scroll-spy support; could be good for large dashboards with lots of sections.
 
 
 - [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
