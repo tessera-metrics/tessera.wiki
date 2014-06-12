@@ -88,7 +88,6 @@
 
 - [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
 - [ ] support Query objects in the API (currently client-side only; just strings in API)
-- [ ] switch markdown rendering to marked, which supports GFM
 - [ ] enable auto-refresh by default
 - [ ] preference for default auto-refresh interval
 - [ ] Add some small UI indicator of what the current refresh period is
