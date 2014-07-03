@@ -5,8 +5,8 @@ but is not used for running the server.
 ### Setting up the Python Environment
 
 ```shell
-git clone git@github.com:urbanairship/cronenberg.git
-cd cronenberg
+git clone git@github.com:urbanairship/tessera.git
+cd tessera
 virtualenv .
 . bin/activate
 
@@ -39,7 +39,7 @@ grunt watch &
 
 ### Create the database and run
 
-Cronenberg runs off of a sqlite backing store, which has to be
+Tessera runs off of a sqlite backing store, which has to be
 initialized, and can be populated with a bunch of demo dashboards. To
 initialize the database and generate the demo dashboards:
 
