@@ -1,16 +1,3 @@
-### Build/Organization
-
-- integrate some proper JS build-fu to minify and compress all the
-  javascript, etc...
-- _Grunt_
-  - [ ] Compile CSS from LESS with
-    [grunt-contrib-less](https://github.com/gruntjs/grunt-contrib-less)
-  - [ ] More sophisticated javascript concatenation + minification can be
-    done with
-    [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify)
-- or _[Gulp](http://gulpjs.com/)_
-  - [gulp-handlebars](https://www.npmjs.org/package/gulp-handlebars)
-  - [browserify-handlebars](https://www.npmjs.org/package/browserify-handlebars)
 
 ### Optimization
 
