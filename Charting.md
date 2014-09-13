@@ -18,3 +18,4 @@ h3. D3-based
 * [D4](http://visible.io)
 * [dc.js](http://dc-js.github.io/dc.js/)
 * [reD3](http://xibbit.github.io/reD3/)
+* [glimpse.js](http://racker.github.io/glimpse.js-website/)
