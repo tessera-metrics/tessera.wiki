@@ -1,4 +1,3 @@
-
 ### Optimization
 
 - consider moving to graphite's raw text protocol
@@ -8,8 +7,6 @@
 - Thresholds
   - Attach them to queries, not presentations
   - if a threshold is triggered, update ALL presentations linked to it
-- The [simple-statistics](https://github.com/tmcw/simple-statistics) library looks like an easy way to add more sophisticated stats analyses to the client side. 
-  - graphite can also do a lot more of that in queries, but integrating that into drilldowns is trickier without parsing graphite expressions
 - add standard deviation to summation model
 
 ### API
