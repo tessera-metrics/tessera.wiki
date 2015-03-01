@@ -22,6 +22,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [dc.js](http://dc-js.github.io/dc.js/)
 * [reD3](http://xibbit.github.io/reD3/)
 * [glimpse.js](http://racker.github.io/glimpse.js-website/)
+* [plottable](http://plottablejs.org/)
 
 ### Other SVG
 
