@@ -16,7 +16,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 ### D3-based
 
 * [Epoch](http://fastly.github.io/epoch/)
-* [metrics-graphics](https://github.com/mozilla/metrics-graphics)
+* [metrics-graphics](http://metricsgraphicsjs.org/)
 * [c3.js](http://c3js.org)
 * [D4](http://visible.io)
 * [dc.js](http://dc-js.github.io/dc.js/)
