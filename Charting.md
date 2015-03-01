@@ -11,6 +11,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 
 * [flot](http://www.flotcharts.org)
 * [Chart.js](http://www.chartjs.org)
+* [ECharts](https://ecomfe.github.io/echarts/index-en.html)
 
 ### D3-based
 
