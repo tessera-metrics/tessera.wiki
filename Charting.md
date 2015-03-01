@@ -1,6 +1,8 @@
+## Charting
+
 There are lots and lots of charting libraries. Until the perfect one arrives, this compiles as many as are relevant. 
 
-### Current in use in Tessera
+### Currently in use in Tessera
 
 * [flot](http://www.flotcharts.org)
 * [nvd3](http://nvd3.org)
@@ -23,3 +25,10 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 ### Other SVG
 
 * [morris.js](http://morrisjs.github.io/morris.js/)
+
+## Time Series Databases
+
+* [Prometheus](https://github.com/prometheus)
+* [OpenTSDB](http://opentsdb.net/)
+* [InfluxDB](http://influxdb.com/)
+* [Graphite](http://graphite.readthedocs.org/en/latest/)
