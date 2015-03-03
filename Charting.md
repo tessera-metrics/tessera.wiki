@@ -23,6 +23,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [reD3](http://xibbit.github.io/reD3/)
 * [glimpse.js](http://racker.github.io/glimpse.js-website/)
 * [plottable](http://plottablejs.org/)
+* [pykcharts](http://pykcharts.com/)
 
 ### Other SVG
 
