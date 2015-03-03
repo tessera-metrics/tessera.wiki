@@ -7,12 +7,12 @@
 - Thresholds
   - Attach them to queries, not presentations
   - if a threshold is triggered, update ALL presentations linked to it
-- add standard deviation to summation model
+- [X] add standard deviation to summation model (added via [simple-statistics](https://github.com/tmcw/simple-statistics) integration. See [Summation.js](https://github.com/urbanairship/tessera/blob/master/js/models/data/Summation.js#L55)
 
 ### API
 
 - [ ] custom error views for API that return proper API responses
-- [ ] Refactor how from_json() works, maybe a metaclass or somesuch, to
+- [X] Refactor how from_json() works, maybe a metaclass or somesuch, to
   cut down on the janky dispatching. UPDATE: With the model existing on the client side now, the server side implementation is likely to disappear soon. 
 
 ### Presentations
