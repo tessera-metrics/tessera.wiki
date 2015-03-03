@@ -102,10 +102,3 @@ example URI: ``/dashboard/1/slug/d4/TimeShift/d2/Isolate``
 Introduced ds.charts.process_series to handle transforming from
 graphite's JSON format to d3 or flot format. For snapshots, will need
 to store in canonical format and transform on render.
-
-
-## Flot
-
-- format values using d3.format() according to item
-- preserve that formatting in the tooltip
-- rework the tooltip to look closer to the one in nvd3
