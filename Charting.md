@@ -26,6 +26,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [pykcharts](http://pykcharts.com/)
 * [uvCharts](http://imaginea.github.io/uvCharts/index.html)
 * [xCharts](http://tenxer.github.io/xcharts/)
+* [rickshaw](http://code.shutterstock.com/rickshaw/)
 
 ### Other SVG
 
