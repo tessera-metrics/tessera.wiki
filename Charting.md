@@ -2,6 +2,8 @@
 
 There are lots and lots of charting libraries. Until the perfect one arrives, this compiles as many as are relevant. This list is strictly limited to non-commercial libraries, and further limited to those that do not require an additional javascript UI framework (such as Angular, Ember, React, etc...).
 
+See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks
+
 ### Currently in use in Tessera
 
 * [flot](http://www.flotcharts.org)
