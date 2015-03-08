@@ -27,6 +27,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [uvCharts](http://imaginea.github.io/uvCharts/index.html)
 * [xCharts](http://tenxer.github.io/xcharts/)
 * [rickshaw](http://code.shutterstock.com/rickshaw/)
+* [dimplejs](http://dimplejs.org/)
 
 ### Other SVG
 
