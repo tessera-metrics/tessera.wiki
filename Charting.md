@@ -1,6 +1,6 @@
 ## Charting
 
-There are lots and lots of charting libraries. Until the perfect one arrives, this compiles as many as are relevant. 
+There are lots and lots of charting libraries. Until the perfect one arrives, this compiles as many as are relevant. This list is strictly limited to non-commercial libraries, and further limited to those that do not require an additional javascript UI framework (such as Angular, Ember, React, etc...).
 
 ### Currently in use in Tessera
 
@@ -24,6 +24,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [glimpse.js](http://racker.github.io/glimpse.js-website/)
 * [plottable](http://plottablejs.org/)
 * [pykcharts](http://pykcharts.com/)
+* [uvCharts](http://imaginea.github.io/uvCharts/index.html)
 
 ### Other SVG
 
