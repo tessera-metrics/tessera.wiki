@@ -45,7 +45,6 @@
 
 ### Editing
 
-- [sidr](http://www.berriart.com/sidr/) looks like an easy way to add an editing sidebar
 - [ ] Grafana's [javascript parser for graphite queries](https://github.com/torkelo/grafana/tree/master/src/app/services/graphite) could be useful
 
 ### UI
@@ -54,14 +53,6 @@
 - Investigate [react](http://facebook.github.io/react/)
   - [Why you might not need MVC with React](http://www.code-experience.com/why-you-might-not-need-mvc-with-reactjs/)
 - custom error views (for 404, etc...)
-- Grid alternatives. Other ways of laying out the dashboard grid, as an alternative to the
-  bootstrap CSS grid. Some of these are interactive, with possibilities for editing.
-  - [Nested](http://suprb.com/apps/nested/)
-  - [uberVU grid](https://github.com/uberVU/grid)
-  - [gridster.js](https://github.com/ducksboard/gridster.js)
-  - [jquery.shapeshift](https://github.com/McPants/jquery.shapeshift)
-
-
 
 
 - [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
