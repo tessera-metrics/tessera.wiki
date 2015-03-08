@@ -28,6 +28,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 
 ### Other SVG
 
+* [chartist.js](http://gionkunz.github.io/chartist-js/)
 * [morris.js](http://morrisjs.github.io/morris.js/)
 
 ## Time Series Databases
