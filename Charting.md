@@ -10,6 +10,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 ### Canvas-based
 
 * [flot](http://www.flotcharts.org)
+* [flotr2](http://humblesoftware.com/flotr2/)
 * [Chart.js](http://www.chartjs.org)
 * [ECharts](https://ecomfe.github.io/echarts/index-en.html)
 
