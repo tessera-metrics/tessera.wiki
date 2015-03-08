@@ -13,6 +13,7 @@ There are lots and lots of charting libraries. Until the perfect one arrives, th
 * [flotr2](http://humblesoftware.com/flotr2/)
 * [Chart.js](http://www.chartjs.org)
 * [ECharts](https://ecomfe.github.io/echarts/index-en.html)
+* [sparky](http://prag.ma/code/sparky/)
 
 ### D3-based
 
