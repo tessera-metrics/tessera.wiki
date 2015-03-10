@@ -32,6 +32,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [xCharts](http://tenxer.github.io/xcharts/)
 * [rickshaw](http://code.shutterstock.com/rickshaw/)
 * [dimplejs](http://dimplejs.org/)
+* [taucharts])(http://www.taucharts.com/)
 
 ### Other SVG
 
