@@ -44,3 +44,4 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [OpenTSDB](http://opentsdb.net/)
 * [InfluxDB](http://influxdb.com/)
 * [Graphite](http://graphite.readthedocs.org/en/latest/)
+* [Atlas](https://github.com/Netflix/atlas)
