@@ -6,8 +6,9 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 
 ### Currently in use in Tessera
 
-* [flot](http://www.flotcharts.org)
-* [nvd3](http://nvd3.org)
+* [flot](http://www.flotcharts.org), with lots of plugins. 
+
+----
 
 ### Canvas-based
 
@@ -19,6 +20,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 
 ### D3-based
 
+* [nvd3](http://nvd3.org)
 * [Epoch](http://fastly.github.io/epoch/)
 * [metrics-graphics](http://metricsgraphicsjs.org/)
 * [c3.js](http://c3js.org)
