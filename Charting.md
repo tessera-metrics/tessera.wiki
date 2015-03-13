@@ -14,7 +14,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [Chart.js](http://www.chartjs.org)
 * [ECharts](https://ecomfe.github.io/echarts/index-en.html)
 * [sparky](http://prag.ma/code/sparky/)
-* [jqPlot](http://www.jqplot.com/)
+* [jqPlot](http://www.jqplot.com/) ([example](http://www.jqplot.com/deploy/dist/examples/))
 
 ### D3-based
 
