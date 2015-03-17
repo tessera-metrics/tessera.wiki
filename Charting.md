@@ -34,6 +34,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [rickshaw](http://code.shutterstock.com/rickshaw/)
 * [dimplejs](http://dimplejs.org/)
 * [taucharts](http://www.taucharts.com/)
+* [peek](http://mtmacdonald.github.io/peek/)
 
 ### Other SVG
 
