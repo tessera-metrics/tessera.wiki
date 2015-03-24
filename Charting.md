@@ -10,6 +10,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 
 ### Canvas-based
 
+* [dygraphs](http://dygraphs.com/)
 * [flotr2](http://humblesoftware.com/flotr2/)
 * [Chart.js](http://www.chartjs.org)
 * [ECharts](https://ecomfe.github.io/echarts/index-en.html)
