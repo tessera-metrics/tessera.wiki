@@ -44,8 +44,12 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 
 ## Time Series Databases
 
-* [Prometheus](https://github.com/prometheus)
+* [Prometheus](https://github.com/prometheus/)
 * [OpenTSDB](http://opentsdb.net/)
+* [KairosDB](http://kairosdb.github.io/)
 * [InfluxDB](http://influxdb.com/)
 * [Graphite](http://graphite.readthedocs.org/en/latest/)
+* [Druid](http://druid.io/)
+* [BlueFlood DB](http://blueflood.io/)
 * [Atlas](https://github.com/Netflix/atlas)
+* [Rhombus](https://github.com/Pardot/Rhombus/)
