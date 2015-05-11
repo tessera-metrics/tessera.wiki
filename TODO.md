@@ -40,7 +40,7 @@
   - [ ] allow selection of which columns are displayed in ``SummationTable``
   - [ ] ``JumboTronSinglestat`` is a hack. A properly responsive presentation
     that scales w/size of parent would rock.
-  - [ ] more options for time formatting
+  - [X] more options for time formatting
   - [ ] tabbed dashboard item container; can contain any items, including dashboard references. If contains a dashboard ref, the referenced dashboard should be rendered dynamically?
 
 ### Editing
@@ -55,11 +55,11 @@
 - custom error views (for 404, etc...)
 
 
-- [ ] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
-- [ ] support Query objects in the API (currently client-side only; just strings in API)
+- [X] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
+- [X] support Query objects in the API (currently client-side only; just strings in API)
 - [ ] enable auto-refresh by default
-- [ ] preference for default auto-refresh interval
-- [ ] Add some small UI indicator of what the current refresh period is
+- [X] preference for default auto-refresh interval
+- [X] Add some small UI indicator of what the current refresh period is
 - [ ] fix the interactive-mode toggle button's active state
 - [ ] set up list of color themes dynamically based on themes dir
 
