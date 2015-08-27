@@ -23,21 +23,18 @@
   - [ ] multi-stat version of ``SingleStat`` that flips through them using a
     carousel (i.e. [Slick](http://kenwheeler.github.io/slick) which is
     the......slickest carousel I've found yet).
-  - nvd3 can do combination area/line graphs
-  - Integrate actual sparklines (such as [jquery.sparkline](http://omnipotent.net/jquery.sparkline/#s-about) or [peity](http://benpickles.github.io/peity/) for very high density displays. 
-  - [ ] nvd3's [sparkline plus](https://github.com/novus/nvd3/blob/master/examples/sparklinePlus.html) might obviate the need for a separate sparkline lib
+  - [x] Integrate actual sparklines (such as [jquery.sparkline](http://omnipotent.net/jquery.sparkline/#s-about) or [peity](http://benpickles.github.io/peity/) for very high density displays. 
   - [ ] [reD3](http://bugzu.github.io/reD3/) has an interesting [day/hour heatmap](http://bugzu.github.io/reD3/#/heatmap)
   - [punchcard](https://github.com/fogleman/Punchcard) is similar, implementing a github-style punchcard view. In python, so server-side.
   - [dc.js](http://nickqizhu.github.io/dc.js/) with [crossfilter](http://square.github.io/crossfilter/).
-  - [ ] nvd3: [multi-bar](http://nvd3.org/examples/multiBar.html) option for time series
   - [ ] nvd3: has an [excellent implementation](http://nvd3.org/examples/bullet.html) of
     Stephen Few's [bullet graph](http://www.perceptualedge.com/articles/misc/Bullet_Graph_Design_Spec.pdf).
   - horizon graphs with [Cubism](http://square.github.io/cubism/)
 - Updates to existing presentations
   - [ ] Thought of a use for the icon picker - adding icons to singlestats (& jumbotron version) could be nice. Potentially change icon along w/threshold rendering. 
   - [ ] 2nd Y axis support
-    - existing options should change from yAxisLabel, yAxisThis, yAxisThat to an array of axis options
-  - [ ] allow selection of which columns are displayed in ``SummationTable``
+    - [x] existing options should change from yAxisLabel, yAxisThis, yAxisThat to an array of axis options
+  - [x] allow selection of which columns are displayed in ``SummationTable``
   - [ ] ``JumboTronSinglestat`` is a hack. A properly responsive presentation
     that scales w/size of parent would rock.
   - [X] more options for time formatting
@@ -57,7 +54,7 @@
 
 - [X] flags for controlling loading/rendering (raw data flag & interactive flag) are clumsy; maybe just let presentations access them as globals in current context? could make multiple dashboards on a page tricky
 - [X] support Query objects in the API (currently client-side only; just strings in API)
-- [ ] enable auto-refresh by default
+- [x] enable auto-refresh by default
 - [X] preference for default auto-refresh interval
 - [X] Add some small UI indicator of what the current refresh period is
 - [ ] fix the interactive-mode toggle button's active state
