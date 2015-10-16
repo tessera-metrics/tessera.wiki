@@ -54,3 +54,4 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [BlueFlood DB](http://blueflood.io/)
 * [Atlas](https://github.com/Netflix/atlas)
 * [Rhombus](https://github.com/Pardot/Rhombus/)
+* [cyanite](http://cyanite.io/)
