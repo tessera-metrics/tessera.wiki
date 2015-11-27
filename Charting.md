@@ -37,6 +37,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [taucharts](http://www.taucharts.com/)
 * [peek](http://mtmacdonald.github.io/peek/)
 * [cirrus](https://github.com/planet-os/cirrusjs). Uses d3, but has both SVG and Canvas rendering.
+* [plotly.js](https://github.com/plotly/plotly.js)
 
 ### Other SVG
 
