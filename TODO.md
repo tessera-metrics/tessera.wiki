@@ -20,6 +20,7 @@
 - New presentations
   - [ ] For very compact dashboards summarizing lots of metrics, could use simple [bootstrap badges](http://getbootstrap.com/components/#badges) for a
     singlestat value, plus actual mini sparklines
+    - Note: I prototyped this, and it didn't look very good
   - [ ] multi-stat version of ``SingleStat`` that flips through them using a
     carousel (i.e. [Slick](http://kenwheeler.github.io/slick) which is
     the......slickest carousel I've found yet).
