@@ -26,7 +26,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [c3.js](http://c3js.org)
 * [D4](http://visible.io)
 * [dc.js](http://dc-js.github.io/dc.js/)
-* [reD3](http://xibbit.github.io/reD3/)
+* [reD3](http://bugzin.github.io/reD3/)
 * [glimpse.js](http://racker.github.io/glimpse.js-website/)
 * [plottable](http://plottablejs.org/)
 * [pykcharts](http://pykcharts.com/)
