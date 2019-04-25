@@ -29,7 +29,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [glimpse.js](http://racker.github.io/glimpse.js-website/)
 * [plottable](http://plottablejs.org/)
 * [uvCharts](http://imaginea.github.io/uvCharts/index.html)
-* [rickshaw](http://code.shutterstock.com/rickshaw/)
+* [rickshaw](https://tech.shutterstock.com/rickshaw/)
 * [dimplejs](http://dimplejs.org/)
 * [taucharts](http://www.taucharts.com/)
 * [peek](http://mtmacdonald.github.io/peek/)
