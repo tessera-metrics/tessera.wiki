@@ -6,7 +6,6 @@
 * [cbeer/docker-tessera](https://github.com/cbeer/docker-tessera)
 * [jbbarth/docker-tessera](https://github.com/jbbarth/docker-tessera)
 * [Anupchat/tessera-docker](https://github.com/Anupchat/tessera-docker)
-* [ChristianKniep/docker-tessera](https://github.com/ChristianKniep/docker-tessera)
 
 ### Tools
 
