@@ -13,7 +13,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 * [dygraphs](http://dygraphs.com/)
 * [flotr2](http://humblesoftware.com/flotr2/)
 * [Chart.js](http://www.chartjs.org)
-* [ECharts](https://www.echartsjs.com/en/index.html)
+* [ECharts](https://echarts.apache.org/)
 * [sparky](http://prag.ma/code/sparky/)
 * [jqPlot](http://www.jqplot.com/) ([example](http://www.jqplot.com/deploy/dist/examples/))
 * [aristochart](https://github.com/adriancooney/aristochart)
