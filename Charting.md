@@ -21,7 +21,7 @@ See also http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_framewor
 ### D3-based
 
 * [nvd3](http://nvd3.org)
-* [Epoch](http://fastly.github.io/epoch/)
+* [Epoch](http://epochjs.github.io/epoch/)
 * [metrics-graphics](http://metricsgraphicsjs.org/)
 * [c3.js](http://c3js.org)
 * [dc.js](http://dc-js.github.io/dc.js/)
